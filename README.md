@@ -6,6 +6,16 @@ Aqui pratico fundamentos de layout, responsividade e estilização — a base qu
 
 ## Autora
 
-**Larissa Carvalho** — Desenvolvedora Full Stack
+**Larissa Carvalho** — Desenvolvedora Full Stack (React, Node.js, APIs REST), de Jaguaruana, Ceará.
 
-[GitHub](https://github.com/larissakcarvalho) · [Instagram](https://instagram.com/dev.larissakcarvalho)
+## Contato
+
+- GitHub: https://github.com/larissakcarvalho
+- LinkedIn: https://www.linkedin.com/in/larissa-carvalho-b77b4a1a2
+- Instagram dev: https://www.instagram.com/dev.larissakcarvalho/ (@dev.larissakcarvalho)
+- E-mail: larissak.decarvalho@gmail.com
+- Portfólio: https://muse.ai/s/site-portfolio-pessoal-xmxe6xwxaxixg8emxo/tltco81BxSHwxtWLnH7hP29PLrcnF0A7_-RHNXl0rl8
+
+## Licença
+
+© 2026 Larissa Carvalho. Este repositório está sob a licença **MIT** (ver [`LICENSE`](LICENSE)).
