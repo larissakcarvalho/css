@@ -1,12 +1,16 @@
+/* Hierarquia/especificidade: id > classe > elemento. Em empate, vence a última regra escrita.
+   O !important abaixo força a cor e vence até o id — usar só em último caso. */
 p {
     color: palevioletred !important;
     background-color: lightgray;
 }
 
+/* Seletor de id: o mais específico dos três, mas perde para o !important acima. */
 #paragrafo {
     color:blueviolet
 }
 
+/* Seletor de classe: fica entre id e elemento na força. */
 .paragrafo {
     color: green;
 }

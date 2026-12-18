@@ -1,3 +1,5 @@
+/* Box model: todo elemento é uma caixa com conteúdo, padding (respiro interno),
+   border (borda) e margin (respiro externo). A largura total = width + paddings + bordas. */
 div {
     width: 400px;
     background-color: blue;

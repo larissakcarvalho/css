@@ -1,3 +1,5 @@
+/* position: relative desloca o elemento a partir da posição original (top/left)
+   e vira a referência para filhos com position: absolute. */
 main {
     width: 800px;
     height: 600px;
@@ -7,6 +9,8 @@ main {
     left: 100px;
 }
 
+/* absolute: sai do fluxo e se posiciona em relação ao ancestral posicionado (o main);
+   right/bottom 0 cola no canto inferior direito dele. */
 .primeira {
     width: 100px;
     height: 100px;
@@ -15,6 +19,7 @@ main {
     right: 0;
     bottom: 0;
 }
+/* fixed: sai do fluxo e se posiciona em relação à janela; fica parado mesmo rolando a página. */
 .segunda {
     width: 100px;
     height: 100px;

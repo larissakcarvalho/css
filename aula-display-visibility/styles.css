@@ -1,3 +1,5 @@
+/* Display e visibility: display define como a caixa se comporta no fluxo
+   (block, inline, inline-block, none...); visibility: hidden esconde mantendo o espaço. */
 main {
     width: 100%;
     color: white;
@@ -10,6 +12,7 @@ h1 {
     margin-top: 20px;
 }
 
+/* inline-block: fica lado a lado como inline, mas aceita width/height como block. */
 .div-1 {
     width: 200px;
     height: 200px;
