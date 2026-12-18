@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<!-- Aula Display e Visibility: três caixas lado a lado com inline-block; os botões chamam toggleDisplay()/toggleVisibility() — o script dessas funções não está neste arquivo, então o clique não alterna nada por enquanto. -->
+<!-- Aula Display e Visibility: três caixas lado a lado com inline-block.
+     Os botões alternam a caixa vermelha (display) e a azul (visibility)
+     para mostrar a diferença: display: none tira a caixa do fluxo e o
+     espaço some; visibility: hidden esconde a caixa, mas o espaço fica. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -24,5 +27,23 @@
         <button onclick="toggleDisplay()">Alternar Display</button>
         <button onclick="toggleVisibility()">Alternar Visibility</button>
     </main>
+
+    <script>
+        // Alterna a caixa vermelha entre inline-block e none.
+        // Com display: none ela sai do fluxo da página, então a caixa azul
+        // ocupa o lugar dela — é isso que diferencia display de visibility.
+        function toggleDisplay() {
+            const caixa = document.querySelector('.div-2');
+            caixa.style.display = caixa.style.display === 'none' ? 'inline-block' : 'none';
+        }
+
+        // Alterna a caixa azul entre visible e hidden.
+        // Com visibility: hidden ela some da tela, mas continua ocupando
+        // o mesmo espaço no layout.
+        function toggleVisibility() {
+            const caixa = document.querySelector('.div-3');
+            caixa.style.visibility = caixa.style.visibility === 'hidden' ? 'visible' : 'hidden';
+        }
+    </script>
 </body>
 </html>
