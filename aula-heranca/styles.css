@@ -1,15 +1,19 @@
+/* Seletor de elemento: vale para todo <p> — é a regra mais geral. */
  p {
     color: blue;
 }
 
+/* Seletor descendente: <p> dentro de <div> em qualquer nível; mais específico que o de cima, vence no conflito. */
 div p {
     color: red;
 }
 
+/* Filho direto (>): só o <p> filho imediato da section, não os mais aninhados. */
 .segunda-section > p {
     color: green;
 }
 
+/* Mesmo padrão na primeira section: cada section colore seu parágrafo direto de um jeito. */
 .primeira-section > p {
     color: blueviolet;
 }

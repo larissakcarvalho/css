@@ -1,3 +1,5 @@
+/* @font-face: registra uma fonte local (arquivo .ttf na pasta fonts) com nome, peso e estilo,
+   para poder usar font-family: "roboto" nas regras abaixo. Um bloco por peso: 400, 500 e 700. */
 @font-face {
     font-family: "roboto";
     src: url("/fonts/Roboto-Regular.ttf") format("truetype");
@@ -19,11 +21,14 @@
     font-style: normal;
 }
 
+/* A fonte vale para a página toda por herança; sans-serif é o plano B se a Roboto não carregar. */
 body {
     font-family: "roboto", sans-serif;
     font-weight: 400;
 }
 
+/* Propriedades de texto: cor, tamanho, sublinhado, peso, caixa alta inicial (capitalize),
+   altura da linha, espaçamento entre letras e alinhamento justificado. */
 p {
     color: blue;
     font-size: 24px;
