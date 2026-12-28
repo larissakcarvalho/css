@@ -3,7 +3,7 @@
      Os botões alternam a caixa vermelha (display) e a azul (visibility)
      para mostrar a diferença: display: none tira a caixa do fluxo e o
      espaço some; visibility: hidden esconde a caixa, mas o espaço fica. -->
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,7 +13,6 @@
 <body>
     <main>
         <h1> Aula Display e Visibility</h1>
-        <p></p>
         <div class="div-1">
             lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
         </div>
@@ -24,25 +23,28 @@
             lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
         </div>
 
-        <button onclick="toggleDisplay()">Alternar Display</button>
-        <button onclick="toggleVisibility()">Alternar Visibility</button>
+        <button type="button" aria-pressed="false" onclick="toggleDisplay(this)">Alternar Display</button>
+        <button type="button" aria-pressed="false" onclick="toggleVisibility(this)">Alternar Visibility</button>
     </main>
 
     <script>
         // Alterna a caixa vermelha entre inline-block e none.
         // Com display: none ela sai do fluxo da página, então a caixa azul
         // ocupa o lugar dela — é isso que diferencia display de visibility.
-        function toggleDisplay() {
+        function toggleDisplay(botao) {
             const caixa = document.querySelector('.div-2');
             caixa.style.display = caixa.style.display === 'none' ? 'inline-block' : 'none';
+            // aria-pressed avisa o leitor de tela se a caixa está escondida.
+            botao.setAttribute('aria-pressed', caixa.style.display === 'none');
         }
 
         // Alterna a caixa azul entre visible e hidden.
         // Com visibility: hidden ela some da tela, mas continua ocupando
         // o mesmo espaço no layout.
-        function toggleVisibility() {
+        function toggleVisibility(botao) {
             const caixa = document.querySelector('.div-3');
             caixa.style.visibility = caixa.style.visibility === 'hidden' ? 'visible' : 'hidden';
+            botao.setAttribute('aria-pressed', caixa.style.visibility === 'hidden');
         }
     </script>
 </body>

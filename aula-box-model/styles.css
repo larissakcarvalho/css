@@ -1,9 +1,11 @@
 /* Box model: todo elemento é uma caixa com conteúdo, padding (respiro interno),
    border (borda) e margin (respiro externo). A largura total = width + paddings + bordas. */
 div {
-    width: 400px;
+    /* min() mantém os 400px da aula sem estourar a tela do celular. */
+    width: min(400px, calc(100% - 88px));
+    box-sizing: border-box;
     background-color: blue;
     padding: 20px;
-    margin: 60px;   
+    margin: clamp(16px, 8vw, 60px);   
     border: 2px solid black;
 }
