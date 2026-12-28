@@ -1,12 +1,13 @@
 /* position: relative desloca o elemento a partir da posição original (top/left)
    e vira a referência para filhos com position: absolute. */
 main {
-    width: 800px;
-    height: 600px;
+    /* Teto de 800x600 da aula, encolhendo em telas menores. */
+    width: min(800px, calc(100% - 32px));
+    height: min(600px, 70vh);
     background-color: brown;
     position: relative;
-    top: 100px;
-    left: 100px;
+    top: clamp(16px, 10vw, 100px);
+    left: clamp(16px, 10vw, 100px);
 }
 
 /* absolute: sai do fluxo e se posiciona em relação ao ancestral posicionado (o main);

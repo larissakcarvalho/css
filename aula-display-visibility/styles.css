@@ -8,27 +8,30 @@ main {
 h1 {
     background-color: black;
     text-align: center;
-    font-size: 50px;
+    font-size: clamp(28px, 8vw, 50px);
     margin-top: 20px;
 }
 
 /* inline-block: fica lado a lado como inline, mas aceita width/height como block. */
 .div-1 {
-    width: 200px;
+    width: min(200px, 100%);
+    box-sizing: border-box;
     height: 200px;
     background-color: black;
     display: inline-block;
 }
 
 .div-2 {
-    width: 200px;
+    width: min(200px, 100%);
+    box-sizing: border-box;
     height: 200px;
-    background-color: red;
+    background-color: #c00000; /* vermelho escuro: texto branco legível */
     display: inline-block;
 }
 
 .div-3 {
-    width: 200px;
+    width: min(200px, 100%);
+    box-sizing: border-box;
     height: 200px;
     background-color: blue;
     display: inline-block;

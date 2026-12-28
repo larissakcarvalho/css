@@ -5,7 +5,7 @@
 
 /* Seletor descendente: <p> dentro de <div> em qualquer nível; mais específico que o de cima, vence no conflito. */
 div p {
-    color: red;
+    color: #c00000; /* vermelho escuro para manter contraste no branco */
 }
 
 /* Filho direto (>): só o <p> filho imediato da section, não os mais aninhados. */
