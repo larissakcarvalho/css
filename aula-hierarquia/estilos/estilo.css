@@ -16,6 +16,9 @@ p {
     color: green;
 }
 
+/* As duas regras p abaixo são a lição de empate: sem o !important da primeira regra,
+   venceria a última escrita (vermelho). Com o !important, nenhuma das duas aparece —
+   elas ficam aqui de propósito, para comparar tirando o !important no navegador. */
 p {
     color: blue;
     
