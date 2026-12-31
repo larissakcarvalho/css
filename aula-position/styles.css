@@ -1,8 +1,10 @@
 /* position: relative desloca o elemento a partir da posição original (top/left)
    e vira a referência para filhos com position: absolute. */
 main {
-    /* Teto de 800x600 da aula, encolhendo em telas menores. */
-    width: min(800px, calc(100% - 32px));
+    /* Teto de 800x600 da aula, encolhendo em telas menores. A largura desconta o
+       deslocamento do left abaixo: sem isso, left + width estourava a viewport
+       em telas intermediárias (~760–900px) e criava rolagem horizontal. */
+    width: min(800px, calc(100% - clamp(16px, 10vw, 100px)));
     height: min(600px, 70vh);
     background-color: brown;
     position: relative;

@@ -5,6 +5,8 @@ div {
     width: min(400px, calc(100% - 88px));
     box-sizing: border-box;
     background-color: blue;
+    /* Texto branco sobre o azul da caixa: contraste legível (o preto padrão ficava em ~2,4:1). */
+    color: white;
     padding: 20px;
     margin: clamp(16px, 8vw, 60px);   
     border: 2px solid black;
